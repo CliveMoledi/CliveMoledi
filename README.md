@@ -1,4 +1,4 @@
-## 👨🏾‍💻🎯 Scope Of Work
+## 👨🏾‍💻🎯 Skills 
 
 * Log analysis & SIEM usage
 * Networking fundamentals
